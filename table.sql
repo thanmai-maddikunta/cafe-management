@@ -9,4 +9,4 @@ create table user(
 );
 
 insert into user(name, contactNumber, email, password, status, role) values
-('John Doe', '1234567890', 'john.doe..@yopmail.com', 'password123', 'true', 'admin');
+('John Doe', '1234567890', 'john.doe.@yopmail.com', 'password123', 'true', 'admin');
